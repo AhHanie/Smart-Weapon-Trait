@@ -14,6 +14,28 @@ namespace SK_Smart_Weapon_Trait
     {
         public static IEnumerable<CodeInstruction> TryCastShotTranspiler(IEnumerable<CodeInstruction> instructions, ILGenerator generator)
         {
+            //      Projectile projectile2 = (Projectile)GenSpawn.Spawn(projectile, resultingLine.Source, caster.Map);
+            //if (equipmentSource.TryGetComp(out CompUniqueWeapon comp))
+            //{
+            //	foreach (WeaponTraitDef item in comp.TraitsListForReading)
+            //	{
+            //		if (item.damageDefOverride != null)
+            //		{
+            //			projectile2.damageDefOverride = item.damageDefOverride;
+            //		}
+            //		if (!item.extraDamages.NullOrEmpty())
+            //		{
+            //			Projectile projectile3 = projectile2;
+            //			if (projectile3.extraDamages == null)
+            //			{
+            //				projectile3.extraDamages = new List<ExtraDamage>();
+            //			}
+            //      projectile2.extraDamages.AddRange(item.extraDamages);
+            //		}
+            //	}
+            //}
+            // <--------------------- Transpiler inserts code here
+            //if (verbProps.ForcedMissRadius > 0.5f) {
             var codes = new List<CodeInstruction>(instructions);
             var tryLaunchMethod = AccessTools.Method(typeof(SmartTraitHelper), nameof(SmartTraitHelper.TryLaunchProjectileSmart));
 
