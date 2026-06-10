@@ -5,7 +5,7 @@
         <label>smart</label>
         <description>An advanced AI has been integrated into this weapon, allowing it to guide every projectile with perfect accuracy.</description>
         <commonality>1</commonality>
-        <weaponCategory>BulletFiring</weaponCategory>
+        <weaponCategory>Gun</weaponCategory>
         <statOffsets>
             <MarketValue>120</MarketValue>
         </statOffsets>
